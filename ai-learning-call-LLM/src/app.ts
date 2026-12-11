@@ -4,6 +4,7 @@ import express, {
   } from "express";
   
   import chatRoutes from "./routes/chat.routes.js";
+  import summarizeRoutes from "./routes/summarize.routes.js"
   
   const app = express();
   
@@ -20,6 +21,7 @@ import express, {
   
   // Chat API
   app.use("/api/chat", chatRoutes);
+  app.use("/api/summarize", summarizeRoutes);
   
   // Centralized error handler
   const errorHandler: ErrorRequestHandler = (
